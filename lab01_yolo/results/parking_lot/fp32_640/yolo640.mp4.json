@@ -1,0 +1,25 @@
+{
+  "frames": 120,
+  "resolution": 640,
+  "canvas": 640,
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "model_bytes": 10720920,
+  "inference_p50_ms": 65.18855000012991,
+  "inference_p95_ms": 86.51723500015578,
+  "end_to_end_fps": 12.418732847142811,
+  "detections": {
+    "person": 103,
+    "tennis racket": 5,
+    "car": 64,
+    "truck": 5,
+    "airplane": 1,
+    "bicycle": 26,
+    "sports ball": 1
+  },
+  "threads": 2,
+  "warmup": 5,
+  "confidence": 0.25,
+  "nms_iou": 0.45
+}

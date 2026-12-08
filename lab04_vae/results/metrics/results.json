@@ -13,7 +13,7 @@
     "clip_norm": 1.0,
     "latent_channels": 12,
     "device": "cpu",
-    "partition": "lab04_vae\\results\\celeba_subset.txt"
+    "partition": "lab04_vae\\results\\dataset\\celeba_subset.txt"
   },
   "train_images": 1536,
   "validation_images": 160,

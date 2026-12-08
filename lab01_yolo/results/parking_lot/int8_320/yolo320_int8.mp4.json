@@ -1,18 +1,18 @@
 {
-  "frames": 62,
+  "frames": 120,
   "resolution": 320,
   "canvas": 640,
   "providers": [
     "CPUExecutionProvider"
   ],
   "model_bytes": 3114699,
-  "inference_p50_ms": 28.6185999866575,
-  "inference_p95_ms": 40.99795497022569,
-  "end_to_end_fps": 25.360204897539987,
+  "inference_p50_ms": 38.495050000165065,
+  "inference_p95_ms": 48.27057499951479,
+  "end_to_end_fps": 20.690843112198564,
   "detections": {
-    "person": 260,
-    "bird": 15,
-    "backpack": 4
+    "person": 44,
+    "airplane": 30,
+    "car": 68
   },
   "threads": 2,
   "warmup": 5,
