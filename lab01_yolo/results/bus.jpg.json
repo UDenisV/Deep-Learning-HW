@@ -1,0 +1,8 @@
+{
+  "backend": "Ultralytics PyTorch",
+  "device": "cpu",
+  "detections": {
+    "bus": 1,
+    "person": 4
+  }
+}

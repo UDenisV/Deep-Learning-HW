@@ -1,0 +1,11 @@
+.venv/
+.lecture-tmp/
+.local-deps/
+__pycache__/
+data/
+outputs/
+*.pt
+*.pth
+*.keras
+*.onnx
+*.engine
